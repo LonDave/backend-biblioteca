@@ -1,6 +1,4 @@
-# Esercitazione — Biblioteca di Quartiere
-
-**Tempo: 45 minuti.** Si consegna uno zip su Classroom.
+# Biblioteca di Quartiere
 
 È una prova generale della verifica: stesse regole, meno cose da fare. La biblioteca comunale organizza
 l'archivio digitale e vuole un piccolo backend: un'**API REST** per gli autori e i loro libri
@@ -93,21 +91,6 @@ Autore inesistente → **404**. `id` che non è un intero positivo (es. `/api/au
   genere). Se l'autore non ha libri, il testo **`Nessun libro in catalogo`**.
 - Autore inesistente → **404** con una pagina HTML che contiene il testo **`Autore non trovato`**.
 - Un foglio di stile `public/stile.css`, servito all'indirizzo `/stile.css` e collegato nella pagina.
-
-## 6. Consegna
-
-Uno zip della cartella del progetto chiamato **`cognome-nome.zip`**, **senza `node_modules`** e senza il
-file del database, con dentro `package.json`, `.env.example` e tutto il codice.
-
-## 7. Valutazione
-
-| Parte | Punti |
-|---|---:|
-| Autori (elenco e dettaglio con i libri) | 25 |
-| Libri (aggiunta ed eliminazione) | 30 |
-| Validazione ed errori | 20 |
-| Sicurezza | 10 |
-| Pagina EJS | 15 |
 
 ---
 
